@@ -1,0 +1,5 @@
+Name: aibeast-chat-api
+Runtime: Node
+Build Command: npm install
+Start Command: node server.js
+Instance Type: Free
